@@ -175,7 +175,7 @@ git push origin main vX.Y.Z
 
 1. 跑测试并打包；
 2. 创建 GitHub Release（附 zip、tar.gz、manifest、SHA256SUMS、latest.json）；
-3. 发布 npm 包（需要仓库 Secret `NPM_TOKEN`，缺少时这一步直接失败）；
+3. 通过 OIDC 发布 npm 包（首次发布前在 npm 包的 Trusted Publisher 中选择 GitHub Actions，绑定 `topmindspace/topmind-skills` 的 `release.yml`，Environment 留空，仅授权 `npm publish`）；
 4. 只保留最近 2 个 GitHub Release，git tag 保留。
 
 公开仓库会被 [skills.sh](https://skills.sh) 自动收录，不需要另外登记。
