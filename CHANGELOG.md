@@ -4,6 +4,10 @@ topmind-skills 的版本记录。GitHub 只保留最近 2 个 Release，本文�
 
 版本真源：`topmind-pack.json`。`package.json`、每个 `SKILL.md` 的 `metadata.version`、`evals/evals.json` 与之一致。
 
+## 4.15.13 — 2026-12-22
+
+- GitHub Actions 通过 npm Trusted Publishing 发布新版本，使用 OIDC 短期凭证，发包流程不再依赖长期令牌。
+
 ## 4.15.12 — 2026-11-18
 
 - 安装诊断支持项目或全局范围，修复前可预演。指向普通文件的技能路径会报告未解决，并保留目标。
